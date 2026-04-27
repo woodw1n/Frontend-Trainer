@@ -1,0 +1,172 @@
+/* Общий стиль страницы */
+body {
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #1a1a1a;
+  background: #f7f8fa;
+  padding: 20px;
+}
+
+/* Кнопки */
+button {
+  font-size: 16px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #c7d0dd;
+  background: #e9eef5;
+  color: #2a2f36;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #dce3ec;
+  border-color: #b8c2d0;
+}
+
+/* Зелёная кнопка "Изучено" */
+.button-learned {
+  border: 1px solid #7ac48f;
+  background: #a8e6b1;
+  color: #1f3b28;
+}
+
+.button-learned:hover {
+  background: #97dca3;
+  border-color: #6ab57f;
+}
+
+/* Серая кнопка по умолчанию */
+.button-default {
+  border: 1px solid #c7d0dd;
+  background: #e9eef5;
+  color: #2a2f36;
+}
+
+.button-default:hover {
+  background: #dce3ec;
+  border-color: #b8c2d0;
+}
+
+/* Кнопка назад */
+.back-btn {
+  margin-bottom: 12px;
+  padding: 6px 12px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #f4f4f4;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #e8e8e8;
+}
+
+/* Главная страница */
+.home-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.home-title {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.home-subtitle {
+  font-size: 20px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Сетка тем — ровно 3 в ряд */
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Карточка темы */
+.topic-card {
+  display: block;
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #222;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  transition: 0.25s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.topic-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  border-color: #d0d7e2;
+}
+
+.topic-card h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.topic-card p {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Карточка вопроса */
+.question-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  border: 1px solid #e5e7eb;
+  transition: 0.25s ease;
+}
+
+.question-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.question-text {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.answer-text {
+  background: #f0f2f5;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin: 14px 0;
+  border-left: 4px solid #4a90e2;
+  font-size: 17px;
+  color: #333;
+}
+
+.toggle-answer-btn {
+  font-size: 16px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #c7d0dd;
+  background: #e9eef5;
+  color: #2a2f36;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-bottom: 12px;
+}
+
+.toggle-answer-btn:hover {
+  background: #dce3ec;
+  border-color: #b8c2d0;
+}
